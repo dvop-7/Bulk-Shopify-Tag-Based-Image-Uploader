@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+
+# Product image folders (customize to match your prefixes)
+XX*/
+XY*/
+XZ*/
+ST*/
+JK*/
+PD*/
+AJ*/
+
+# Test upload folder
+test_upload/
+
+# Archive
+Archive/
+
+# Logs
+*.csv
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
